@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjlnhrdtregli"]
+
+[ext_resource type="PackedScene" uid="uid://xxp3xdannokn" path="res://Art/Models/Environment/gltf/rubble_large.gltf.glb" id="1_ac5se"]
+
+[node name="rubble_large_gltf" instance=ExtResource("1_ac5se")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="rubble_large" index="0"]
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="rubble_large/StaticBody3D" index="0"]
+polygon = PackedVector2Array(3.86468, -0.0234814, 3.2523, 3.47787, -3.59301, 3.44209, -4.09762, -0.0180248)

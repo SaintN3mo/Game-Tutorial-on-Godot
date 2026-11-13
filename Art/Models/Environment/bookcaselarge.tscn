@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://b03ub0p75e7p0"]
+
+[ext_resource type="PackedScene" uid="uid://di6vyau54whdg" path="res://Art/Models/Environment/gltf/bookcase_double_decoratedB.gltf.glb" id="1_xw63u"]
+
+[node name="bookcase_double_decoratedB_gltf" instance=ExtResource("1_xw63u")]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cbq61u1o3sith"
+path="res://.godot/imported/jingles_hit_8.ogg-5546294801497c95e83943bb44fe873f.oggvorbisstr"
+
+[deps]
+
+source_file="res://addons/audio/addons/kenney music jingles/Hit jingles/jingles_hit_8.ogg"
+dest_files=["res://.godot/imported/jingles_hit_8.ogg-5546294801497c95e83943bb44fe873f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

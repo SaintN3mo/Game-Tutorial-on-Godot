@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3 uid="uid://cuvjp75vmj5p0"]
+
+[ext_resource type="PackedScene" uid="uid://dy1180lrpx8cj" path="res://inventory/abstract_item.tscn" id="1_vux22"]
+[ext_resource type="Script" path="res://inventory/armor.gd" id="2_bcrpp"]
+
+[node name="Armor" instance=ExtResource("1_vux22")]
+script = ExtResource("2_bcrpp")

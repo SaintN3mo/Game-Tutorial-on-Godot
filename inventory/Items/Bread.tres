@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://cpnq5wib8foth"]
+
+[ext_resource type="Texture2D" uid="uid://cm1lho4ivw2h5" path="res://Art/Textures/bread.png" id="1_a30e7"]
+[ext_resource type="Script" path="res://inventory/item.gd" id="2_vbbs5"]
+
+[resource]
+script = ExtResource("2_vbbs5")
+name = "bread"
+icon = ExtResource("1_a30e7")
+desc = "Stale Bread! Goes great with a good cup of mead! Otherwise...stale bread..."
+rarity = 0
+type = 0
+value = 0

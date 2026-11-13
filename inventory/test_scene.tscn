@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://caqru5cmmhgdk"]
+
+[ext_resource type="PackedScene" uid="uid://cuvjp75vmj5p0" path="res://inventory/armor.tscn" id="1_simgc"]
+
+[node name="TestScene" type="Node2D"]
+
+[node name="Armor" parent="." instance=ExtResource("1_simgc")]

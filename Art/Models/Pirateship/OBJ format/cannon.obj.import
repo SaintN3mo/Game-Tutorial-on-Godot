@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dniw18hgijqj3"
+path="res://.godot/imported/cannon.obj-768b7d73b3f3245cc59227c3422129c4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cannon.obj-768b7d73b3f3245cc59227c3422129c4.mesh"]
+
+source_file="res://Art/Models/Pirateship/OBJ format/cannon.obj"
+dest_files=["res://.godot/imported/cannon.obj-768b7d73b3f3245cc59227c3422129c4.mesh", "res://.godot/imported/cannon.obj-768b7d73b3f3245cc59227c3422129c4.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

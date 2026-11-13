@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdoekw6bmsmp1"]
+
+[ext_resource type="PackedScene" uid="uid://d1ndpbxqe863o" path="res://Art/Models/Environment/gltf/wall_broken.gltf.glb" id="1_0ff6r"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_d0p5w"]
+
+[node name="wall_broken_gltf" instance=ExtResource("1_0ff6r")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall_broken" index="0"]
+physics_material_override = SubResource("PhysicsMaterial_d0p5w")
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="wall_broken/StaticBody3D" index="0"]
+polygon = PackedVector2Array(-2.00893, 4.06421, -2.06044, 0.0257555, 2.10165, -0.00515094, 2.03983, 4.08482)

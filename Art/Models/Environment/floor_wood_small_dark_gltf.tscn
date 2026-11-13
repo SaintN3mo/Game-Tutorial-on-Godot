@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgimhm5msso46"]
+
+[ext_resource type="PackedScene" uid="uid://bg38aqevnvj16" path="res://Art/Models/Environment/gltf/floor_wood_small_dark.gltf.glb" id="1_ue3tb"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_6yjfr"]
+
+[node name="floor_wood_small_dark_gltf" instance=ExtResource("1_ue3tb")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_6yjfr")

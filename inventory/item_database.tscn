@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://n7uglfw737m2"]
+
+[ext_resource type="Script" path="res://inventory/ItemDatabase.gd" id="1_8wsof"]
+[ext_resource type="PackedScene" uid="uid://cckqdvbsawb3x" path="res://inventory/player.tscn" id="2_00chp"]
+
+[node name="ItemDatabase" type="Node2D"]
+script = ExtResource("1_8wsof")
+
+[node name="Player" parent="." instance=ExtResource("2_00chp")]

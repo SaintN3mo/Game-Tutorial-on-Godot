@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://bujhf86su4w2x"]
+
+[ext_resource type="Texture2D" uid="uid://b67kl1g50fqui" path="res://Art/Textures/Leather_boots_t-01.png" id="1_1c47r"]
+[ext_resource type="Script" path="res://inventory/item.gd" id="2_mr1sc"]
+
+[resource]
+script = ExtResource("2_mr1sc")
+name = "Leather boots"
+icon = ExtResource("1_1c47r")
+desc = "Leather Boots! Dropped by undead pirates. Athough withered and soggy, they are still great quality!"
+rarity = 5
+type = 5
+value = 8

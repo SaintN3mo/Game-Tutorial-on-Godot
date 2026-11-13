@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://f67wejbwfx5l"]
+
+[ext_resource type="PackedScene" uid="uid://nifud0tll5l5" path="res://Art/Models/Environment/gltf/floor_tile_small_broken_B.gltf.glb" id="1_6wmgl"]
+
+[sub_resource type="HeightMapShape3D" id="HeightMapShape3D_5iijp"]
+map_width = 3
+map_depth = 3
+map_data = PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="floor_tile_small_broken_B_gltf" instance=ExtResource("1_6wmgl")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor_tile_small_broken_B" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor_tile_small_broken_B/StaticBody3D" index="0"]
+shape = SubResource("HeightMapShape3D_5iijp")

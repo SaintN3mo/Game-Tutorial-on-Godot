@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c3f52pagblaob"
+path="res://.godot/imported/boat_large.obj-bac98ab0665c18f0245f725045807940.mesh"
+
+[deps]
+
+files=["res://.godot/imported/boat_large.obj-bac98ab0665c18f0245f725045807940.mesh"]
+
+source_file="res://Art/Models/Pirateship/OBJ format/boat_large.obj"
+dest_files=["res://.godot/imported/boat_large.obj-bac98ab0665c18f0245f725045807940.mesh", "res://.godot/imported/boat_large.obj-bac98ab0665c18f0245f725045807940.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://mc5ktfsgop5o"]
+
+[ext_resource type="PackedScene" uid="uid://bcwi5urlvbluf" path="res://Art/Models/Environment/gltf/bottle_A_labeled_green.gltf.glb" id="1_5qn8v"]
+
+[node name="bottle_A_labeled_green_gltf" instance=ExtResource("1_5qn8v")]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkbhlse4f6d3r"
+path="res://.godot/imported/music_zapsplat_easy_cheesy.mp3-2dae2ac4e2f64db8346760b4b4d6aecf.mp3str"
+
+[deps]
+
+source_file="res://addons/audio/addons/kenney music jingles/Pizzicato jingles/music_zapsplat_easy_cheesy.mp3"
+dest_files=["res://.godot/imported/music_zapsplat_easy_cheesy.mp3-2dae2ac4e2f64db8346760b4b4d6aecf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

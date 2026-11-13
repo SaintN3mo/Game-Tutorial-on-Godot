@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://d38ynqog7ah06"]
+
+[ext_resource type="PackedScene" uid="uid://rtriaov05bp1" path="res://Art/Models/Environment/gltf/floor_tile_small_weeds_B.gltf.glb" id="1_4yqvw"]
+
+[sub_resource type="HeightMapShape3D" id="HeightMapShape3D_77brj"]
+
+[node name="floor_tile_small_weeds_B_gltf" instance=ExtResource("1_4yqvw")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor_tile_small_weeds_B" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor_tile_small_weeds_B/StaticBody3D" index="0"]
+transform = Transform3D(-6.55671e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.55671e-08, 0, 0, 0)
+shape = SubResource("HeightMapShape3D_77brj")

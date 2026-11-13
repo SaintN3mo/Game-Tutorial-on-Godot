@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://buyb8wklti5e4"
+path="res://.godot/imported/shovel.obj-45b1e8897fc43f88c4a1a38a8ea55906.mesh"
+
+[deps]
+
+files=["res://.godot/imported/shovel.obj-45b1e8897fc43f88c4a1a38a8ea55906.mesh"]
+
+source_file="res://Art/Models/Pirateship/OBJ format/shovel.obj"
+dest_files=["res://.godot/imported/shovel.obj-45b1e8897fc43f88c4a1a38a8ea55906.mesh", "res://.godot/imported/shovel.obj-45b1e8897fc43f88c4a1a38a8ea55906.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

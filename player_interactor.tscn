@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://cjy04dqc0sjmp"]
+
+[ext_resource type="PackedScene" uid="uid://di45ab330bpxs" path="res://Scenes/interactor.tscn" id="1_7jf8k"]
+[ext_resource type="Script" path="res://PlayerInteractor.gd" id="2_arbjp"]
+
+[node name="PlayerInteractor" instance=ExtResource("1_7jf8k")]
+script = ExtResource("2_arbjp")
+
+[connection signal="area_exited" from="." to="." method="_on_area_exited"]

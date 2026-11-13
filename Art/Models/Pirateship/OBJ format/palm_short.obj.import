@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://fmbfp7wu5qa8"
+path="res://.godot/imported/palm_short.obj-90d8e59f76f2bb64a8894d92e8d9320e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/palm_short.obj-90d8e59f76f2bb64a8894d92e8d9320e.mesh"]
+
+source_file="res://Art/Models/Pirateship/OBJ format/palm_short.obj"
+dest_files=["res://.godot/imported/palm_short.obj-90d8e59f76f2bb64a8894d92e8d9320e.mesh", "res://.godot/imported/palm_short.obj-90d8e59f76f2bb64a8894d92e8d9320e.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

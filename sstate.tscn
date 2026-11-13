@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpyc41saii768"]
+
+[ext_resource type="Texture2D" uid="uid://djsusn8yimdhl" path="res://icon.svg" id="1_gb4al"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ebky7"]
+radius = 158.013
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Watchman" type="Node2D" parent="."]
+
+[node name="Icon" type="Sprite2D" parent="Watchman"]
+position = Vector2(251, 143)
+texture = ExtResource("1_gb4al")
+
+[node name="Area2D" type="Area2D" parent="Watchman"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Watchman/Area2D"]
+position = Vector2(246, 148)
+shape = SubResource("CircleShape2D_ebky7")

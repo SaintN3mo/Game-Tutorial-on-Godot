@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://ded3e7qmxdynx"]
+
+[ext_resource type="PackedScene" uid="uid://dp52t3rj8j7a7" path="res://Art/Models/Environment/gltf/wall_inset_shelves_broken.gltf.glb" id="1_47bg6"]
+
+[node name="wall_inset_shelves_broken_gltf" instance=ExtResource("1_47bg6")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall_inset_shelves_broken" index="0"]
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="wall_inset_shelves_broken/StaticBody3D" index="0"]
+polygon = PackedVector2Array(-2, 4, -2.0428, 0.0300412, 2.03078, 0.0300412, 2.0428, 4.00749)

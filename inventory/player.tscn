@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://cckqdvbsawb3x"]
+
+[ext_resource type="Script" path="res://inventory/Actions.gd" id="1_uke6y"]
+[ext_resource type="Script" path="res://inventory/player.gd" id="1_uq3ot"]
+[ext_resource type="PackedScene" uid="uid://dguvw8soargre" path="res://inventory/slot_1.tscn" id="2_nxwbb"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_tk1vb"]
+size = Vector2(50, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o3yi0"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_uq3ot")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Actions" type="HBoxContainer" parent="UI"]
+unique_name_in_owner = true
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+script = ExtResource("1_uke6y")
+
+[node name="Slot1" parent="UI/Actions" instance=ExtResource("2_nxwbb")]
+layout_mode = 2
+
+[node name="Slot2" parent="UI/Actions" instance=ExtResource("2_nxwbb")]
+layout_mode = 2
+
+[node name="Slot3" parent="UI/Actions" instance=ExtResource("2_nxwbb")]
+layout_mode = 2
+
+[node name="Slot4" parent="UI/Actions" instance=ExtResource("2_nxwbb")]
+layout_mode = 2
+
+[node name="Slot5" parent="UI/Actions" instance=ExtResource("2_nxwbb")]
+layout_mode = 2
+
+[node name="Slot6" parent="UI/Actions" instance=ExtResource("2_nxwbb")]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("PlaceholderTexture2D_tk1vb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_o3yi0")

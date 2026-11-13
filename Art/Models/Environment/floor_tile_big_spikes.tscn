@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://djq6sx5yttv1v"]
+
+[ext_resource type="PackedScene" uid="uid://47iexsjhukb8" path="res://Art/Models/Environment/gltf/floor_tile_big_spikes.glb" id="1_o24w0"]
+
+[node name="floor_tile_big_spikes" instance=ExtResource("1_o24w0")]
+
+[node name="spikes" parent="floor_tile_big_spikes2" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)

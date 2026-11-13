@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://d0iji551f2w8k"]
+
+[ext_resource type="PackedScene" uid="uid://bm8qjrllfeaig" path="res://Art/Models/Environment/gltf/floor_tile_extralarge_grates.gltf.glb" id="1_tdywg"]
+
+[node name="floor_tile_extralarge_grates_gltf" instance=ExtResource("1_tdywg")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1"]
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="StaticBody3D" index="0"]
+depth = 8.0
+polygon = PackedVector2Array(4.14874, 0.119136, -4.12071, 0.133152, -4.12071, -1.07222, 4.14874, -1.10026)

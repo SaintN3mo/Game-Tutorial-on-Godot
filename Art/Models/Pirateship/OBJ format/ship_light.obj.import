@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bily25b8br2pn"
+path="res://.godot/imported/ship_light.obj-98c7c0a6e46669d3d8f89e978b5f38ff.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ship_light.obj-98c7c0a6e46669d3d8f89e978b5f38ff.mesh"]
+
+source_file="res://Art/Models/Pirateship/OBJ format/ship_light.obj"
+dest_files=["res://.godot/imported/ship_light.obj-98c7c0a6e46669d3d8f89e978b5f38ff.mesh", "res://.godot/imported/ship_light.obj-98c7c0a6e46669d3d8f89e978b5f38ff.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

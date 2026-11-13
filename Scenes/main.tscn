@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3 uid="uid://0iv56km2t0kt"]
+
+[ext_resource type="PackedScene" uid="uid://du7j4bu7smgbf" path="res://Scenes/environment.tscn" id="2_3kjyo"]
+[ext_resource type="PackedScene" uid="uid://bn0c3h8kc67eb" path="res://Scenes/knight.tscn" id="2_g335j"]
+[ext_resource type="PackedScene" uid="uid://scpgx4gd8tsw" path="res://Scenes/chest.tscn" id="3_otbmq"]
+[ext_resource type="PackedScene" uid="uid://cckqdvbsawb3x" path="res://inventory/player.tscn" id="4_bdjfl"]
+[ext_resource type="PackedScene" uid="uid://cx3lby47j5wv" path="res://Scenes/chest_large_gold.tscn" id="5_4b2w7"]
+
+[node name="Main" type="Node3D"]
+
+[node name="Environment" parent="." instance=ExtResource("2_3kjyo")]
+
+[node name="chest3" parent="Environment" instance=ExtResource("3_otbmq")]
+transform = Transform3D(-0.560711, 0, 0.828011, 0, 1, 0, -0.828011, 0, -0.560711, -12.9729, 27.807, 94.897)
+large_scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="chest4" parent="Environment" instance=ExtResource("3_otbmq")]
+transform = Transform3D(-0.560711, 0, 0.828011, 0, 1, 0, -0.828011, 0, -0.560711, -18.0148, 27.1011, 80.9208)
+large_scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="chest5" parent="Environment" instance=ExtResource("3_otbmq")]
+transform = Transform3D(-0.560711, 0, 0.828011, 0, 1, 0, -0.828011, 0, -0.560711, -18.0148, 35.3399, 63.9745)
+large_scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="chest6" parent="Environment" instance=ExtResource("3_otbmq")]
+transform = Transform3D(0.999787, 0, 0.0206457, 0, 1, 0, -0.0206457, 0, 0.999787, -11.4605, 35.3399, 52.3088)
+large_scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="Player" parent="." instance=ExtResource("4_bdjfl")]
+
+[node name="chest" parent="." instance=ExtResource("3_otbmq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.61145, 49.055, -10.9086)
+large_scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="chest_large_gold" parent="." instance=ExtResource("5_4b2w7")]
+transform = Transform3D(-0.989724, 0.105119, 0.0969386, 0.104618, 0.99446, -0.0102468, -0.0974787, 0, -0.995238, -10.2177, 30.114, 103.758)
+
+[node name="Knight" parent="." instance=ExtResource("2_g335j")]
+transform = Transform3D(0.895696, 0, 0.444666, 0, 1, 0, -0.444666, 0, 0.895696, -16.2591, 49.6763, -4.41535)

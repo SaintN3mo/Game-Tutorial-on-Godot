@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://bgkssj0q8bs0r"]
+
+[ext_resource type="PackedScene" uid="uid://b1yx2w0ogiyt0" path="res://addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/ladder.gltf" id="1_0akfm"]
+
+[node name="ladder2" instance=ExtResource("1_0akfm")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="ladder" index="0"]
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="ladder/StaticBody3D" index="0"]
+depth = 0.1
+polygon = PackedVector2Array(0.144374, 0.00644528, 0.139218, 0.797925, -0.164999, 0.792769, -0.162421, 0.00902338)

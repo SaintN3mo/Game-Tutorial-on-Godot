@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://batyw1n854sbm"
+path="res://.godot/imported/jingles_sax_15.ogg-b90fdbc67a5a1b0d1d5f5f363f9df95b.oggvorbisstr"
+
+[deps]
+
+source_file="res://addons/audio/addons/kenney music jingles/Sax jingles/jingles_sax_15.ogg"
+dest_files=["res://.godot/imported/jingles_sax_15.ogg-b90fdbc67a5a1b0d1d5f5f363f9df95b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
